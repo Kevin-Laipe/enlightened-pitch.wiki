@@ -1,6 +1,4 @@
-# Mockups
-
-## Home page
+# Home page
 
 Every card here appears only once, different printings of the same card won't be shown here.
 
