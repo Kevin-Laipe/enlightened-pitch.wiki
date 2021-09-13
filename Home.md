@@ -1,1 +1,1 @@
-Welcome to the enlightened-pitch wiki!
+Welcome to the Enlightened Pitch wiki!
