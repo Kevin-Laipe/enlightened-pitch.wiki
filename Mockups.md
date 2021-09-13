@@ -2,7 +2,7 @@
 
 Every card here appears only once, different printings of the same card won't be shown here.
 
-
+[[/images/home_page.jpg|alt=Homepage mockup|width=1000px]]
 
 We need to make/find some icons.
 
